@@ -3362,9 +3362,9 @@ $\dot{q_i}$와 $\dot{p_i}$에 해밀턴 운동 방정식을 대입하면 이는
 \chapter{중심력과 천체역학 (Central Forces and Celestial Mechanics)}
 
 \section{개요}
-우리는 지금까지 뉴턴 역학, 라그랑주 역학, 그리고 해밀턴 역학에 대해 배웠다. 이들은 모두 고전역학의 접근 방법이다. 우리는 지금부터 이 접근 방법을 알맞게 활용하여, 고전역학의 중요 분야 중 하나인 중심력에 의한 운동을 분석하려 한다.
+우리는 지금까지 뉴턴 역학, 라그랑주 역학, 그리고 해밀턴 역학에 대해 배웠다. 이들은 모두 고전역학의 접근 방법이다. 우리는 지금부터 이 접근 방법들을 적절히 활용하여, 고전역학의 중요 분야 중 하나인 중심력에 의한 운동을 분석하려 한다.
 
-두 개의 물체로 이루어진 계가 있고, 두 물체 사이에 작용하는 힘이 두 물체의 중심을 이은 선과 나란한 경우를 생각하자. 이처럼 중심력이 작용하는 두 물체가 주어진 상황을 물리학에선 \textbf{이체 문제(two-body problem)}라고 한다. 이체 문제는 우리가 완벽히 풀 수 있는 문제이며, 천체역학과 같은 분야에서 아주 빈번하게 활용된다.
+두 개의 물체로 이루어진 계가 있고, 두 물체 사이에 작용하는 힘이 두 물체의 중심을 이은 선과 나란한 경우를 생각하자. 이처럼 두 물체 사이에 중심력이 작용하는 상황을 물리학에선 \textbf{이체 문제(two-body problem)}라고 한다. 이체 문제는 해를 완벽히 구할 수 있으며, 천체역학과 같은 분야에서 아주 빈번하게 활용된다.
 
 한편 물체가 세 개 이상인 경우부턴 문제를 완벽히 풀 수 없다.\footnote{대표적인 예시가 바로 삼체 문제(three-body problem)이다.} 이러한 문제들은 중심력으로부터의 논의가 아닌 다른 방식의 논의를 요구한다. 이처럼 다양한 물체가 모인 입자계의 운동역학은 9장에서 등장할 것이다.
 
@@ -3377,7 +3377,7 @@ $\dot{q_i}$와 $\dot{p_i}$에 해밀턴 운동 방정식을 대입하면 이는
 \end{aligned}
 \label{eq:8.1}
 \end{equation}
-가 성립한다. 이제 우리는 계의 라그랑지안을 두 가지 형태로 쓸 수 있다. 하나는 $\mathbf{r}_1, \mathbf{r}_2$를 이용한 형태이고, 다른 하나는 $\mathbf{R}, \mathbf{r}$를 이용한 형태이다. 그 결과는
+이 성립한다. 이제 우리는 계의 라그랑지안을 두 가지 형태로 쓸 수 있다. 하나는 $\mathbf{r}_1, \mathbf{r}_2$를 이용한 형태이고, 다른 하나는 $\mathbf{R}, \mathbf{r}$를 이용한 형태이다. 그 결과는
 \begin{equation}
 \begin{aligned}
     \mathcal{L} &= \frac{1}{2}m_1|\dot{\mathbf{r}}_1|^2 + \frac{1}{2}m_2|\dot{\mathbf{r}}_2|^2 - U(r) \\
@@ -3392,7 +3392,7 @@ $\dot{q_i}$와 $\dot{p_i}$에 해밀턴 운동 방정식을 대입하면 이는
 \end{equation}
 를 \textbf{환산 질량(reduced mass)}이라고 정의한다.
 
-우리는 좌표계의 원점을 마음대로 잡을 수 있는 자유가 있다. 만약 좌표계의 원점을 $\mathbf{R}$로 잡는다면, $\mathbf{R}$은 영벡터가 되므로 계의 라그랑지안은 오직 $\mathbf{r}$만의 함수가 된다. 이것이 뜻하는 바는 다음과 같다. 우리는 이체 문제를 일체 문제로 바꿀 수 있다. 이때 일체 문제에 해당하는 입자의 질량은 환산 질량이다. 만약 각 입자의 궤도 $\mathbf{r}_1(t), \mathbf{r}_2(t)$가 궁금하다면, 일체 문제를 풀어 $\mathbf{r}(t)$를 구한 후 식 \ref{eq:8.1}을 이용하면 된다.
+우리는 좌표계의 원점을 마음대로 잡을 수 있는 자유가 있다. 만약 좌표계의 원점을 $\mathbf{R}$로 잡는다면, $\mathbf{R}$은 영벡터가 되므로 계의 라그랑지안은 오직 $\mathbf{r}$만의 함수가 된다. 이체 문제가 일체 문제로 바뀌는 것이다! 일체 문제에 해당하는 입자의 질량은 환산 질량 $\mu$이다. 이제 우리는 일체 문제를 풀어 $\mathbf{r}(t)$를 구한 후, 식 \ref{eq:8.1}에 대입하여 각 입자의 궤도 $\mathbf{r}_1(t), \mathbf{r}_2(t)$를 구할 수 있다.
 
 \section{운동 방정식 (Equations of Motion)}
 우리는 이체 문제를 환산 질량을 가진 한 입자의 운동을 푸는 문제로 바꾸었다. 이제 이 입자의 운동 방정식을 구해 보자. 먼저 뉴턴의 제2법칙으로부터
@@ -3405,12 +3405,12 @@ $\dot{q_i}$와 $\dot{p_i}$에 해밀턴 운동 방정식을 대입하면 이는
     \mu (\mathbf{r} \times \ddot{\mathbf{r}}) = F(r) (\mathbf{r} \times \hat{\mathbf{r}}) = \mathbf{0}.
     \label{eq:8.5}
 \end{equation}
-한편 식 \ref{eq:8.5}의 좌변은 $\mu (\mathbf{r} \times \dot{\mathbf{r}})$의 시간 미분과 같고, 이는 다시 각운동량 $\mathbf{L}$의 시간 미분과 같다. 따라서
+식 \ref{eq:8.5}의 좌변은 $\mu (\mathbf{r} \times \dot{\mathbf{r}})$의 시간 미분과 같고, 이는 다시 각운동량 $\mathbf{L}$의 시간 미분과 같다. 따라서
 \begin{equation}
     \dot{\mathbf{L}} = \mathbf{0}
     \label{eq:8.6}
 \end{equation}
-이다. 즉, 중심력이 작용하는 문제에선 각운동량이 보존된다. 각운동량 보존은 구면 대칭을 의미한다. 이 말은 특정한 회전축을 잡고 계를 회전시키더라도 계를 기술하는 물리 법칙은 변하지 않는다는 뜻이다. 따라서 중심력이 작용하는 문제 상황은 평면에서 기술된다. 평면을 기술하는 좌표계는 무엇인가? 극좌표계 $(r, \theta)$를 도입하면 계의 라그랑지안은
+이다. 즉, 중심력이 작용하는 문제에선 각운동량이 보존된다. 각운동량 보존은 구면 대칭을 의미한다. 이 말은 특정한 회전축을 잡고 계를 회전시키더라도 계를 기술하는 물리 법칙은 변하지 않는다는 뜻이다. 따라서 중심력이 작용하는 문제 상황은 평면 상에서 기술된다. 평면을 기술하는 좌표계는 무엇인가? 극좌표계 $(r, \theta)$를 도입하면 계의 라그랑지안은
 \begin{equation}
     \mathcal{L} = \frac{1}{2}\mu(\dot{r}^2 + r^2\dot{\theta}^2) - U(r)
     \label{eq:8.7}
@@ -3427,18 +3427,18 @@ $\dot{q_i}$와 $\dot{p_i}$에 해밀턴 운동 방정식을 대입하면 이는
 \end{equation}
 을 얻는다. 양변에 $\mathrm{d}t$를 곱하고 적분하면 $t = t(r)$을 구할 수 있으며, 이것의 역함수는 $r =r(t)$가 될 것이다. 운동 방정식은 이렇게 풀린다.
 
-한편 $r=r(t)$ 대신 $r = r(\theta)$를 구하는 것이 유용할 때가 있다. 이때 $\mathrm{d}\theta$는
+$r=r(t)$ 대신 $r = r(\theta)$가 필요한 경우는 어떨까? 이 경우
 \begin{equation}
     \mathrm{d}\theta = \frac{\mathrm{d}\theta}{\mathrm{d}t} \frac{\mathrm{d}t}{\mathrm{d}r}\mathrm{d}r = \frac{\dot{\theta}}{\dot{r}}
 \end{equation}
-이므로, $\dot{\theta} = (l/\mu r^2)$와 식 \ref{eq:8.9}를 대입하여
+가 성립하므로, $\dot{\theta} = (l/\mu r^2)$와 식 \ref{eq:8.9}의 $\dot{r}$을 대입하여
 \begin{equation}
     \theta(r) = \int \frac{\pm (l/r^2)\mathrm{d}r}{\sqrt{2\mu \left( E-U-\frac{l^2}{2\mu r^2}\right)}}
     \label{eq:8.11}
 \end{equation}
-을 얻는다. 역시 이 적분의 역함수는 $r = r(\theta)$가 될 것이다. 식 \ref{eq:8.9}와 식 \ref{eq:8.11}에 중심력장 $U(r) = \alpha r^{\nu}$을 대입하면 이들은 완전히 풀린다.
+를 풀면 된다. 역시 이 적분의 역함수는 $r = r(\theta)$가 될 것이다. 식 \ref{eq:8.9}와 식 \ref{eq:8.11}에 중심력장 $U(r) = -kr^{n}$을 대입하면 이들은 완전히 풀린다. 8.6절을 참고하라.
 
-\section{비네 방정식 (Binet Equation)}
+\section{비네 방정식 (Binet Equation)*}
 이번에는 환산 질량을 가진 입자의 운동 방정식을 라그랑주 역학으로 구해 보자. 계의 라그랑지안인 식 \ref{eq:8.7}에 $r$에 대한 오일러-라그랑주 방정식
 \begin{equation*}
     \frac{\partial \mathcal{L}}{\partial r} - \frac{\mathrm{d}}{\mathrm{d}t}\frac{\partial \mathcal{L}}{\partial \dot{r}} = 0
@@ -3448,7 +3448,7 @@ $\dot{q_i}$와 $\dot{p_i}$에 해밀턴 운동 방정식을 대입하면 이는
     \mu(\ddot{r} - r\dot{\theta}^2) = -\frac{\partial U}{\partial r} = F(r)
     \label{eq:8.12}
 \end{equation}
-변수 치환 $u \equiv r^{-1}$을 이용하면
+한편 변수 치환 $u \equiv r^{-1}$을 이용하면
 \begin{equation*}
 \begin{aligned}
     \frac{\mathrm{d}u}{\mathrm{d}\theta} &= -\frac{1}{r^2}\frac{\mathrm{d}r}{\mathrm{d}\theta} = -\frac{1}{r^2}\frac{\mathrm{d}r}{\mathrm{d}t}\frac{\mathrm{d}t}{\mathrm{d}\theta} = -\frac{1}{r^2}\frac{\dot{r}}{\dot{\theta}} = -\frac{\mu}{l}\dot{r} \\
@@ -3458,20 +3458,20 @@ $\dot{q_i}$와 $\dot{p_i}$에 해밀턴 운동 방정식을 대입하면 이는
 이고, 따라서 $\ddot{r}$과 $r\dot{\theta}^2$은
 \begin{equation}
     \begin{aligned}
-        \ddot{r} &= -\frac{l^2}{\mu^2}u^2 \frac{\mathrm{d}^2u}{\mathrm{d}\theta^2} \\
+        \ddot{r} &= -\frac{l^2}{\mu^2}u^2 \frac{\mathrm{d}^2u}{\mathrm{d}\theta^2}, \\
         r\dot{\theta}^2 &= \frac{l^2}{\mu^2}u^3
     \end{aligned}
 \end{equation}
-이므로 식 \ref{eq:8.12}에 대입하여
+을 만족한다. 이들을 식 \ref{eq:8.12}에 대입하면
 \begin{equation}
     \frac{\mathrm{d}^2u}{\mathrm{d}\theta^2}  + u = -\frac{\mu}{l^2} \frac{1}{u^2} F(u^{-1})
 \end{equation}
-을 얻는다. 변수를 다시 $r$로 바꾸면
+을 얻고, 변수를 다시 $r$로 바꾸면
 \begin{equation}
     \frac{\mathrm{d}^2}{\mathrm{d}\theta^2}  \left(\frac{1}{r}\right) + \frac{1}{r} = -\frac{\mu r^2}{l^2}F(r).
     \label{eq:8.15}
 \end{equation}
-이 방정식은 \textbf{비네 방정식(Binet equation)}이다. 비네 방정식은 입자의 궤도가 $r=r(\theta)$로 주어질 때 입자가 받는 힘을 구하는 방법을 제공한다.
+와 같은 \textbf{비네 방정식(Binet equation)}을 얻는다. 비네 방정식은 입자의 궤도가 $r=r(\theta)$로 주어진 경우 입자가 받는 힘을 곧바로 구할 수 있도록 해 준다.
 
 \begin{examplebox}{예제 8.1}
 \begin{example}
@@ -3479,37 +3479,34 @@ $\dot{q_i}$와 $\dot{p_i}$에 해밀턴 운동 방정식을 대입하면 이는
 \end{example}
 \end{examplebox}
 \begin{solution}
-    먼저 입자에 작용하는 힘을 구하기 위해 비네 방정식을 사용하자. 우선
+    먼저 입자가 받는 힘을 구하기 위해 비네 방정식을 사용하자. 식 \ref{eq:8.15}의 우변 첫째 항에 들어갈 식을 계산하면
     \begin{equation}
     \begin{aligned}
         \frac{\mathrm{d}}{\mathrm{d}\theta} \left( \frac{1}{r} \right) &= \frac{\mathrm{d}}{\mathrm{d}\theta} \left(\frac{e^{-\alpha \theta}}{k} \right) = \frac{-\alpha e^{-\alpha \theta}}{k} \\
         \frac{\mathrm{d}^2}{\mathrm{d}\theta^2} \left( \frac{1}{r} \right) &= \frac{\alpha^2 e^{-\alpha \theta}}{k} = \frac{\alpha^2}{r}
     \end{aligned}
     \end{equation}
-    이므로, 이를 식 \ref{eq:8.15}에 대입하여
+    이므로, 이를 대입하여 정리하면
     \begin{equation}
         F(r) = -\frac{l^2}{\mu r^3}(\alpha^2 +1)
     \end{equation}
-    을 얻는다. 즉, 로그 나선 궤도를 생성하는 중심력은 $r^{-3}$에 비례한다. 흥미롭게도 닫힌 궤도를 생성하는 중심력은 $r^{-2}$에 비례하는 경우와 $r$에 비례하는 경우 두 가지밖에 없다. 전자의 예시는 중력이며 후자의 예시는 단순 조화 진동자의 복원력이다. 이에 관한 논의는 8.10절에서 더 자세히 등장할 것이다.
+    을 얻는다. 즉, 로그 나선 궤도를 생성하는 중심력은 $r^{-3}$에 비례한다.\footnote{흥미롭게도 닫힌 궤도를 생성하는 중심력은 $r^{-2}$에 비례하는 경우와 $r$에 비례하는 경우밖에 없다. 전자의 예시는 중력이며 후자의 예시는 단순 조화 진동자의 복원력이다. 증명은 베르트랑의 정리(Bertrend's theorem)을 참고하라.}
 
-    다음으로 $\theta(t)$를 구하자. $l = \mu r^2 \dot{\theta}$이므로, $r=ke^{\alpha\theta}$를 대입하면
-    \begin{equation}
-        e^{2\alpha \theta} \mathrm{d}\theta = \frac{l}{\mu k^2} \mathrm{d}t
-    \end{equation}
-    이다. 이를 적분하면
+    다음으로 $\theta(t)$를 구하자. $l = \mu r^2 \dot{\theta}$에 $r=ke^{\alpha\theta}$를 대입하고 적분하면
     \begin{equation}
         \begin{aligned}
+            e^{2\alpha \theta} \mathrm{d}\theta &= \frac{l}{\mu k^2} \mathrm{d}t \\
             e^{2\alpha\theta} &= \frac{2\alpha l t}{\mu k^2} + C \\
             \theta(t) &= \frac{1}{2\alpha} \ln{\left(\frac{2\alpha l t}{\mu k^2} + C\right)}
         \end{aligned}
     \end{equation}
-    를 얻는다. 이때 $C$는 적분 상수이다. $\theta(t)$를 $r=ke^{\alpha\theta}$에 대입하면
+    를 얻는다. 이때 $C$는 적분 상수이다. $\theta(t)$를 $r=ke^{\alpha\theta}$에 대입하면 $r(t)$는
     \begin{equation}
         r(t) = k\sqrt{\frac{2\alpha l t}{\mu k^2}+C}
     \end{equation}
-    가 나온다. 각운동량 $l$과 적분 상수 $C$는 초기 조건으로부터 결정될 것이다.
+    이다. 각운동량 $l$과 적분 상수 $C$는 초기 조건으로부터 결정될 것이다.
 
-    마지막으로 계의 총 에너지를 구하자. $r=\infty$에서 계의 퍼텐셜 에너지를 0이라고 잡자. 그렇다면 퍼텐셜 에너지 함수는
+    마지막으로 계의 총 에너지를 구하자. $r=\infty$에서 계의 퍼텐셜 에너지가 0이 되도록 기준점을 잡으면, 퍼텐셜 에너지 함수는
     \begin{equation}
         U(r) = -\int F(r) \mathrm{d}r = -\frac{l^2(\alpha^2+1)}{2\mu r^2}
     \end{equation}
@@ -3517,7 +3514,7 @@ $\dot{q_i}$와 $\dot{p_i}$에 해밀턴 운동 방정식을 대입하면 이는
     \begin{equation}
         \dot{r} = \frac{\mathrm{d}r}{\mathrm{d}\theta} \dot{\theta} = \alpha k e^{\alpha \theta} \frac{l}{\mu r^2} = \frac{\alpha l}{\mu r}
     \end{equation}
-    을 대입하면 계의 총 에너지는 다음과 같다.
+    을 대입하면 계의 총 에너지는 다음과 같이 구해진다.
     \begin{equation}
         E = \frac{1}{2}\mu \left( \frac{\alpha l}{\mu r} \right)^2 + \frac{l^2}{2\mu r^2} - \frac{l^2(\alpha^2+1)}{2\mu r^2} = 0
     \end{equation}
@@ -3527,15 +3524,16 @@ $\dot{q_i}$와 $\dot{p_i}$에 해밀턴 운동 방정식을 대입하면 이는
 \vspace{1em} % 줄 아래에 약간의 여백을 줍니다.
 
 \section{유효 퍼텐셜 (Effective Potential)}
-식 \ref{eq:8.8}에서 등장하는 $(l^2/2\mu r^2)$의 정체는 무엇일까? 물체의 운동을 $r$에 대해 분석하기 위해, 이 항을 마치 퍼텐셜 에너지처럼 생각하자. 10장에서 우리는 이것이 원심력이 만드는 퍼텐셜 에너지임을 알게 될 것이다. 이제 우리는
+식 \ref{eq:8.8}에 등장하는 $(l^2/2\mu r^2)$의 정체는 무엇일까? 물체의 운동을 $r$에 대해 분석하기 위해, 이 항을 마치 추가적인 퍼텐셜 에너지처럼 생각하자. 10장을 참고하면 이것의 정체가 원심력이 만드는 퍼텐셜 에너지임을 알 수 있다. 이제 우리는
 \begin{equation}
     V(r) \equiv U(r) + \frac{l^2}{2\mu r^2}
 \end{equation}
-와 같이 \textbf{유효 퍼텐셜(effective potential)}이라는 양을 정의할 수 있다. 특히 중력과 같이 역제곱 법칙을 따르는 중심력 $F(r) = - \alpha r^{-2}$이 주어진 경우, $U(r=\infty)=0$에서 유효 퍼텐셜은
+와 같이 \textbf{유효 퍼텐셜(effective potential)}이라는 양을 정의한다. 중력과 같이 역제곱 법칙을 따르는 중심력 $F(r) = -kr^{-2}$이 주어진 경우, $U(r=\infty)=0$에서 유효 퍼텐셜은 정의에 따라
 \begin{equation}
-    V(r) = -\frac{\alpha}{k} + \frac{l^2}{2\mu r^2}
+    V(r) = -\frac{k}{r} + \frac{l^2}{2\mu r^2}
+    \label{eq:8.24}
 \end{equation}
-의 형태를 따른다. 유효 퍼텐셜 함수의 개형은 그림 \ref{eq:8.1}에 나와 있다.
+의 형태를 따른다. 식 \ref{eq:8.24}의 개형은 그림 \ref{eq:8.1}에 나와 있다.
 
 \begin{figure}
     \centering
@@ -3544,43 +3542,345 @@ $\dot{q_i}$와 $\dot{p_i}$에 해밀턴 운동 방정식을 대입하면 이는
     \label{fig:8.1}
 \end{figure}
 
-잠시 1장의 내용을 떠올려 보자. 우리는 퍼텐셜 에너지의 그래프를 통해 계의 운동을 추측할 수 있었다. 지금이 바로 그런 경우이다. 먼저 계의 에너지가 $E_1$이라면 질량 $\mu$를 그진 입자는 $r=r_3$에서 원운동한다. 다음으로 계의 에너지가 $E_2$라면 입자는 $r_2 \leq r \leq r_4$에 구속되어 타원 궤도를 그린다. 마지막으로 계의 에너지가 $E_3$라면 입자는 속박되지 않고 쌍곡선 궤도를 그릴 것이다. $\frac{1}{2}\mu r^2 = E-V(r)$이므로, 계가 가질 수 있는 에너지의 하한은 $E_1$이다.
+우리는 1장에서 퍼텐셜 에너지의 그래프를 통해 계의 운동을 추측하는 법을 배웠다. 지금이 바로 그걸 써먹을 때이다. 계의 에너지가 $E_1$이라면 입자는 $r=r_3$에서 원운동한다. 계의 에너지가 $E_2$라면 입자는 $r_2 \leq r \leq r_4$에 속박되어 타원 궤도를 그린다. 계의 에너지가 $E_3$라면 입자는 무한히 멀리 운동할 수 있다. $\frac{1}{2}\mu \dot{r}^2 = E-V(r) > 0$이므로, 계가 가질 수 있는 에너지의 하한은 $E_1$이다.
 
 \section{케플러의 법칙 (Kepler's Laws of Planetary Motion)}
-우리는 8.5절에서 유효 퍼텐셜 함수의 그래프를 통해 환산 질량을 갖는 입자의 궤도를 정성적으로 추론했다. 이제는 정량적으로 구할 차례이다. 이 과정은 다음과 같은 놀라운 법칙으로 설명하는 편이 좋겠다. 영국의 천문학자 요하네스 케플러(Johannes Kepler, 1571-1630)는 태양계를 이루는 행성의 공전에 대한 법칙인 \textbf{케플러의 법칙(Kepler's laws of planetary motion)}을 다음과 같이 발표했다.
+우리는 8.5절에서 환산 질량을 갖는 입자의 궤도를 정성적으로 추론했다. 이제는 정량적으로 구할 차례이다. 이 과정은 다음과 같은 놀라운 법칙과 함께 설명하는 편이 좋겠다. 영국의 천문학자 요하네스 케플러(Johannes Kepler, 1571-1630)는 태양계를 이루는 행성의 공전에 대한 법칙인 \textbf{케플러의 법칙(Kepler's laws of planetary motion)}을 다음과 같이 발표했다.
 
-태양계는 근사적으로 중력이라는 중심력이 작용하는 계로 볼 수 있다. 따라서 우리는 이 절에서 케플러의 법칙을 유도하며 궤적을 확인할 것이다.
+\begin{enumerate}
+    \item \textbf{제1법칙 (타원 궤도의 법칙):} 행성은 태양을 한 초점으로 하는 타원 궤도를 그리며 공전한다.
+    \item \textbf{제2법칙 (면적 속도 일정의 법칙):} 행성과 태양을 연결하는 선분이 단위 시간 동안 휩쓸고 지나가는 면적은 항상 일정하다.
+    \item \textbf{제3법칙 (조화의 법칙):} 행성의 공전 주기의 제곱은 궤도 장반경의 세제곱에 비례한다.
+\end{enumerate}
 
-먼저 제1법칙부터 보자.
+태양계는 근사적으로 중력이라는 중심력이 작용하는 계로 볼 수 있다. 따라서 우리는 입자의 궤도를 유도하며 케플러의 법칙을 확인할 것이다.
 
+먼저 제1법칙부터 보자. 식 \ref{eq:8.11}에 중력장 $U(r)= -kr^{-2}$을 대입하면
+\begin{equation}
+    \theta(r) = \int \frac{\pm (l/r^2)\mathrm{d}r}{\sqrt{2\mu \left( E+\frac{k}{r}-\frac{l^2}{2\mu r^2}\right)}} + \theta_0.
+    \label{eq:8.25}
+\end{equation}
+이때 $\theta_0$는 적분 상수이다. 변수 치환 $u \equiv (1/r)$을 이용하면 식 \ref{eq:8.25}는
+\begin{equation}
+    \begin{aligned}
+    \theta(u) &= \mp \int \frac{\mathrm{d}u}{\sqrt{\frac{2\mu E}{l^2} + \frac{2\mu k}{l^2}u - u^2}} + \theta_0 \\
+    &= \mp \int \frac{\mathrm{d}u}{\sqrt{\left(\frac{2\mu E}{l^2} + \frac{\mu^2 k^2}{l^4}\right) - \left( u - \frac{\mu k}{l^2} \right)^2}} + \theta_0
+    \end{aligned}
+    \label{eq:8.26}
+\end{equation}
+로 바뀐다. 이제 다음과 같은 치환
+\begin{equation}
+    \alpha \equiv \frac{\mu k}{l^2}, \quad \epsilon \equiv \sqrt{1 + \frac{2El^2}{\mu k^2}}
+    \label{eq:8.27}
+\end{equation}
+을 도입하면 이 적분은
+\begin{equation}
+    \theta(u) = \mp \int \frac{\mathrm{d}u}{\sqrt{\alpha^2\epsilon^2 - (u-\alpha)^2}} + \theta_0 = \pm \arccos\left(\frac{u-\alpha}{\alpha \epsilon}\right) + \theta_0
+    \label{eq:8.28}
+\end{equation}
+와 같이 풀린다. 양변에 코사인을 취하고 $u = {r}^{-1}$을 대입하면
+\begin{equation}
+    \cos{(\theta - \theta_0)} = \frac{u-\alpha}{\alpha \epsilon}
+    \label{eq:8.29}
+\end{equation}
+을 얻는다. 편의를 위해 $r(\theta)$가 $\theta=0$에서 최솟값을 갖도록 좌표축을 잡자. 이 경우 $\theta_0 = 0$이므로, 우리는 최종적으로
+\begin{equation}
+    \frac{\alpha}{r} = 1 + \epsilon \cos{\theta}
+    \label{eq:8.30}
+\end{equation}
+을 얻는다.\footnote{만약 $r(\theta)$가 $\theta=0$에서 최댓값을 가지도록 좌표축을 잡으면 $\theta_0 = \pi$이므로 궤도 방정식은 $\frac{\alpha}{r} = 1 - \epsilon \cos{\theta}$가 된다.} 식 \ref{eq:8.30}은 원뿔곡선의 극방정식이다. 이때 $\epsilon$은 궤도의 \textbf{이심률(eccentricity)}이며 $2\alpha$는 궤도의 \textbf{직현(latus rectum)}이다. 이심률에 따른 식 \ref{eq:8.30}의 개형은 그림 \ref{fig:8.2}에 나와 있다.
 
+\begin{figure}
+    \centering
+\includegraphics[width=0.7\linewidth]{figure8.2.jpg}
+    \caption{이심률 $\epsilon$에 따른 궤도의 개형이다.}
+    \label{fig:8.2}
+\end{figure}
+
+특히 주목할 것은 이심률과 에너지의 관계이다. 식 \ref{eq:8.27}을 참고하라. $\epsilon > 1$이면 $E > 0$이고 입자의 궤도는 쌍곡선이다. $\epsilon = 1$이면 $E = 0$이고 입자의 궤도는 포물선이다. $0 < \epsilon < 1$이면 $ E_1 < E < 0$이고 입자의 궤도는 타원이다. $\epsilon = 0$이면 $E = E_1$이고 입자의 궤도는 원이다. 이때 $E_1$은 8.5절에서 본 유효 퍼텐셜의 최솟값이며, 이심률과 에너지의 관계에 따라 $E_1 = -\frac{\mu k^2}{2l^2}$을 만족할 것이다.
+
+타원 궤도에 대해 조금 더 설명하자. 타원 궤도에서 초점까지의 거리가 가장 먼 곳과 가장 가까운 곳을 \textbf{장축단(apsis)}이라고 한다. 특히 가장 가까운 곳(periapsis)을 $r_{\min}$, 가장 먼 곳(apoapsis)을 $r_{\max}$라고 하면 식 \ref{eq:8.30}에 따라
+\begin{equation}
+    r_{\min} = \frac{\alpha}{1+\epsilon}, \quad r_{\max} = \frac{\alpha}{1-\epsilon}
+\end{equation}
+가 성립한다. 한편 타원 궤도의 장반경을 $a$, 단반경을 $b$라고 두면 이들은 타원의 성질과 이심률의 정의에 따라
+\begin{equation}
+    a = \frac{r_{\min}+r_{\max}}{2} = \frac{\alpha}{1-\epsilon^2} = \frac{k}{2|E|}, \quad b = a\sqrt{1-\epsilon^2} = \frac{\alpha}{\sqrt{1-\epsilon^2}} = \frac{l}{\sqrt{2\mu |E|}}
+    \label{eq:8.32}
+\end{equation}
+을 만족한다. 이상에서 우리는
+\begin{equation}
+    b = \sqrt{\alpha a}
+    \label{eq:8.33}
+\end{equation}
+를 얻는다.
+
+환산 질량 $\mu$를 가진 입자가 타원 궤도를 그리는 경우, 실제 항성과 행성의 궤적 역시 타원 궤도를 그린다. 다만 항성의 질량은 행성보다 굉장히 크므로, 우리는 항성이 행성의 타원 궤도의 한 초점에 정지해 있는 것으로 근사할 수 있다. 식 \ref{eq:8.1}을 참고하라. 이상의 논의에서 우리는 케플러의 제1법칙을 확인할 수 있다.
+
+다음으로 케플러의 제2법칙을 확인하자. $\mathbf{r}(t)$가 시간 간격 $\mathrm{d}t$ 동안 휩쓸고 지나가는 면적을 $\mathrm{d}A$라고 하면
+\begin{equation}
+    \mathrm{d}A = \frac{1}{2}|\mathbf{r} \times \mathrm{d}\mathbf{r}| = \frac{1}{2}|\mathbf{r} \times \dot{\mathbf{r}}| \mathrm{d}t = \frac{l}{2\mu}\mathrm{d}t
+    \label{eq:8.34}
+\end{equation}
+이므로 $\dot{A} = (l/2\mu)$가 되어 면적 속도가 일정함을 확인할 수 있다. 각운동량 보존은 중력장뿐만 아닌 일반적인 중심력장의 경우에도 성립하므로, 케플러의 제2법칙은 일반적인 중심력장에서도 성립한다.
+
+마지막으로 케플러의 제3법칙을 확인하자. 행성의 공전 주기를 $\tau$라고 하면, 타원의 면적은 $ab\pi$이므로
+\begin{equation}
+    ab\pi = \int_{0}^{\tau} \frac{l}{2\mu} \, \mathrm{d}t = \frac{l\tau}{2\mu}
+    \label{eq:8.35}
+\end{equation}
+가 성립한다. 식 \ref{eq:8.33}을 참고하면, 식 \ref{eq:8.35}는
+\begin{equation}
+    \tau^2 = \frac{4\mu^2 a^3 \alpha \pi^2}{l^2} = \frac{4\pi^2 \mu}{k}a^3
+    \label{eq:8.36}
+\end{equation}
+처럼 쓸 수 있다. 즉, 주기의 제곱은 긴반지름의 세제곱에 비례한다. 질량 $M$인 항성과 질량 $m$인 행성 사이에 중력이 작용하는 경우 $k = GMm$이므로, 대입하여
+\begin{equation}
+    \tau^2 = \frac{4\pi^2}{G(M+m)}a^3 \approx \frac{4\pi^2}{GM}a^3
+    \label{eq:8.37}
+\end{equation}
+를 얻는다. 식 \ref{eq:8.37}은 정확히 케플러의 제3법칙을 의미한다.
 
 \section{라플라스-룽게-렌츠 벡터 (Laplace-Runge-Lenz Vector)*}
+뉴턴의 법칙 $\dot{\mathbf{p}} = f(r)\mathbf{\hat{r}}$을 다시 보자. 이 식의 양변에 각운동량 $\mathbf{L}$을 외적하면
+\begin{equation}
+    \dot{\mathbf{p}} \times \mathbf{L} = \frac{\mu f(r)}{r}\left( \mathbf{\hat{r}} \times (\mathbf{r} \times \dot{\mathbf{r}}) \right) = \frac{\mu f(r)}{r} \left( \mathbf{r}(\mathbf{r} \cdot \dot{\mathbf{r}}) - r^2\dot{\mathbf{r}} \right).
+\end{equation}
+이때 $\mathbf{r} \cdot \dot{\mathbf{r}} = \frac{1}{2}\frac{\mathrm{d}}{\mathrm{d}t}(\mathbf{r} \cdot \mathbf{r}) = r\dot{r}$이고 $\dot{\mathbf{L}} = \mathbf{0}$이므로
+\begin{equation}
+    \frac{\mathrm{d}}{\mathrm{d}t}\left(\mathbf{p} \times \mathbf{L}\right) = -\mu f(r)r^2 \left( \frac{\dot{\mathbf{r}}}{r} - \frac{\mathbf{r}\dot{r}}{r^2} \right) = -\mu f(r)r^2 \frac{\mathrm{d}}{\mathrm{d}t}\left( \frac{\mathbf{r}}{r} \right)
+\end{equation}
+이다. $f(r) = -kr^{-2}$라고 가정하면 우리는
+\begin{equation}
+    \frac{\mathrm{d}}{\mathrm{d}t}\left( \mathbf{p} \times \mathbf{L} - \mu k\frac{\mathbf{r}}{r} \right) = \mathbf{0}
+\end{equation}
+을 얻는다. 따라서 다음과 같이 정의되는 벡터 $\mathbf{A}$는 시간에 따라 보존된다.
+\begin{equation}
+    \mathbf{A} \equiv \mathbf{p} \times \mathbf{L} - \mu k\frac{\mathbf{r}}{r}.
+    \label{eq:LRL}
+\end{equation}
+이 벡터를 \textbf{라플라스-룽게-렌츠 벡터(Laplace-Runge-Lenz vector)} 혹은 LRL 벡터라고 한다. LRL 벡터는 입자의 궤도에 대한 정보를 담고 있다. 따라서 이를 이용하면 복잡한 계산 없이도 입자의 궤도를 구할 수 있다. 일례로 $\mathbf{A}$와 $\mathbf{r}$을 내적하면
+\begin{equation}
+    \mathbf{A} \cdot \mathbf{r} = (\mathbf{p} \times \mathbf{L}) \cdot \mathbf{r} - \frac{\mu k}{r}(\mathbf{r} \cdot \mathbf{r}).
+    \label{eq:8.42}
+\end{equation}
+우변의 첫째 항은
+\begin{equation}
+    (\mathbf{p} \times \mathbf{L}) \cdot \mathbf{r} = (\mathbf{r} \times \mathbf{p}) \cdot \mathbf{L} = \mathbf{L} \cdot \mathbf{L} = l^2
+\end{equation}
+이므로 식 \ref{eq:8.42}는
+\begin{equation}
+    rA\cos{\theta} = l^2 - \mu k r
+    \label{eq:8.44}
+\end{equation}
+이다. 여기서 $\theta$는 $\mathbf{A}$와 $\mathbf{r}$ 사이의 각이다. 식 \ref{eq:8.44}를 알맞게 정리하면
+\begin{equation}
+    \frac{1}{r} = \frac{\mu k}{l^2} + \frac{A}{l^2}\cos{\theta}.
+    \label{eq:8.45}
+\end{equation}
+한편 LRL 벡터의 크기의 제곱은 $A^2 = \mathbf{A} \cdot \mathbf{A} = 2\mu El^2 + \mu^2k^2 = \mu k \epsilon$이다. 이를 대입하고 $\alpha = (\mu k /l^2)$을 이용하면 식 \ref{eq:8.45}는 식 \ref{eq:8.30}과 동일함을 알 수 있다.
 
 \section{궤도역학 (Orbital Dynamics)}
+중심력에 의한 운동은 여러 분야에서 유용하게 활용된다. 천체나 우주선 등의 궤도를 다루는 궤도역학이 그 한 예시이다. 이 절에서는 중심력에 의한 운동에서 유도되어 궤도역학에서 중요하게 다루어지는 몇 가지 개념들을 짚고 넘어가고자 한다.
 
-\section{근일점각과 세차 운동 (Apsidal Angles and Precession)*}
+먼저 \textbf{활력방정식(vis-viva equation)}은 중력장에 의해 닫힌 궤도를 그리며 회전하는 물체의 속도를 구할 때 활용되는 방정식이다. 유도는 다음과 같다. 닫힌 궤도에서 $E < 0$이므로, 식 \ref{eq:8.32}에 따라 $E = -(k/2a)$이다. 따라서 계의 에너지는
+\begin{equation}
+    E = -\frac{k}{2a} = \frac{1}{2}mv^2 - \frac{k}{r^2}
+    \label{eq:8.46}
+\end{equation}
+이다. 이때 $M$은 중심 물체의 질량이며, $m$은 우리가 속도를 궁금해하는 물체의 질량이다. $k=GMm$을 대입하고 정리하면
+\begin{equation}
+    v^2 = GM \left(\frac{2}{r} - \frac{1}{a} \right)
+    \label{eq:vis-viva}
+\end{equation}
+을 얻는다.
 
-\section{원 궤도의 안정성 (Stability of Circular Orbits)}
+다음으로 우주선의 궤도 이동에 관한 \textbf{호만 전이(Hohmann transfer)}를 소개하자. 우주선은 엔진의 분사를 통해 자신의 궤도를 바꾼다. 호만 전이 궤도는 태양을 한 초점으로 하며 장축단이 $r_1, r_2$인 타원 궤도이며, 2번의 순간 분사로 동일 평면상에 놓인 두 원 궤도 사이를 이동하는 궤도 중 우주선의 연료 소모량을 최소화하는 궤도로 알려져 있다.\footnote{만약 다체문제를 적용한다거나 연료 분사 횟수가 늘어나도 된다는 식의 조건 완화가 있다면 이중 타원 궤도 등 호만 전이 궤도보다 연료 소모량을 최소화하는 궤도가 존재한다.} 두 원 궤도의 반지름을 각각 $r_1, r_2$라고 하자. 활력방정식에 따르면 반지름이 $r_1$인 원 궤도에서 우주선의 속력 $v_1$은 다음과 같다.
+\begin{equation}
+    v_1 = \sqrt{\frac{GM}{r_1}}
+\end{equation}
+그리고 호만 전이 궤도의 출발점 $r_1$에서 우주선이 갖는 속력 $v_{t1}$은
+\begin{equation}
+    v_{t1} = \sqrt{GM \left(\frac{2}{r_1} - \frac{2}{r_1+r_2}\right)} = \sqrt{\frac{GM}{r_1}}\sqrt{\frac{2r_2}{r_1+r_2}}.
+\end{equation}
+비슷하게 반지름이 $r_2$인 원 궤도에서 우주선의 속력 $v_2$는
+\begin{equation}
+    v_2 = \sqrt{\frac{GM}{r_2}}
+\end{equation}
+이고, 호만 전이 궤도의 도착점 $r_2$에서 우주선이 갖는 속력 $v_{t2}$은
+\begin{equation}
+    v_{t2} = \sqrt{GM \left( \frac{2}{r_2} - \frac{2}{r_1+r_2}\right)} = \sqrt{\frac{GM}{r_2}}\sqrt{\frac{2r_1}{r_1+r_2}}.
+\end{equation}
+따라서 총 속도 변화량 $\Delta v$는
+\begin{equation}
+    \begin{aligned}
+        \Delta v &= \Delta v_1 + \Delta v_2 = (v_{t1} - v_1) + (v_{t2} - v_2) \\
+        &= \sqrt{\frac{GM}{r_1}} \left(\sqrt{\frac{2r_2}{r_1+r_2}} + 1 \right) + \sqrt{\frac{GM}{r_2}} \left(\sqrt{\frac{2r_1}{r_1+r_2}} + 1 \right)
+    \end{aligned} 
+\end{equation}
+이 된다. 한편 호만 전이 궤도를 이동하는 데 걸리는 시간 $\tau$는, 호만 전이 궤도가 타원의 절반임을 고려하면 케플러의 제3법칙에 의해
+\begin{equation}
+    \tau = \frac{1}{2}\sqrt{\frac{4\pi^2 a^3}{GM}} = \pi \sqrt{\frac{(r_1+r_2)^3}{8GM}}
+\end{equation}
+임을 알 수 있다. 호만 전이 궤도는 우주선의 연료 소모를 최소화하지만 항해 시간의 최소화를 보장해주지는 않는다.
+
+\section{장축단각과 세차 운동 (Apsidal Angles and Precession)*}
+만약 중심력장 하에서 운동하는 입자가 원이 아닌 궤도를 그리며 속박되어 있다면 궤도의 초점으로부터 입자까지의 거리 $r$은 장축단 사이에 존재할 것이다. 즉, $r$은 장축단 거리(apsidal distance)에 의해 제한된다. 유효 퍼텐셜 함수의 그래프인 그림 \ref{fig:8.2}는 이 경우 오직 두 개의 장축단 거리만이 존재함을 보여 준다. 하지만 각도 $\theta$가 한 바퀴를 완전히 회전했을 때 입자가 원래 위치로 돌아오리라는 보장은 없다. 입자의 궤적은 $r_{\mathrm{min}} \leq r \leq r_{\mathrm{max}}$을 만족하면서 열린 곡선을 그릴 수 있기 때문이다. 그림 \ref{fig:8.3}을 참고하라.
+
+\begin{figure}
+    \centering
+\includegraphics[width=0.5\linewidth]{figure8.3.jpg}
+    \caption{열린 곡선을 그리는 입자의 궤도이다.}
+    \label{fig:8.3}
+\end{figure}
+
+우리는 연속된 장축단 거리 사이의 각도를 \textbf{장축단각(apsidal distance)}이라고 한다. 만일 입자가 타원과 같이 닫힌 궤도를 그린다면 장축단각은 $\pi$이다. 반면 열린 궤도를 그린다면 입자는 매 회전마다 서로 다른 지점에서 장축단 거리에 도달하게 되며, 장축단각은 $2\pi$의 유리수 배로 나타낼 수 없다. 특히 궤도가 거의 닫혀 있다면 장축단 거리는 운동 평면 내에서 미세한 세차 운동(precession)을 한다. 이 현상은 $x$방향과 $y$방향 운동의 진동수가 거의 같은 2차원 단순 조화 진동자의 운동이 천천히 회전하는 경우와 유사하다. 2.2절을 참고하라.
+
+흥미롭게도 장축단각은 중심력장을 만드는 힘에 따라 달라진다. 중력과 같이 역제곱 법칙을 따르는 힘은 닫힌 궤도를 만드는 힘이다. 하지만 실제 문제 상황은 조금 다르다. 예를 들어 수성과 태양 사이에 작용하는 중력은 $r^{-2}$에 비례하지만, 다른 천체와의 섭동으로 인해 수성이 받는 알짜힘은 정확히 $r^{-2}$에 비례하지 않는다. 실제로 수성의 장축단각은 이론적 예측과 1세기 당 $574''$만큼의 차이를 보인다.
+
+지난 몇백 년간 훌륭한 마법사들은 중력 섭동을 고려하여 $531''$의 오차를 보정했다. 나머지 $43''$은 무엇일까? 이는 상대성 이론에 따른 결과이다. 확인해 보자. 비네 방정식 식 \ref{eq:8.15}에 역제곱 법칙을 따르는 힘 $F$를 넣으면
+\begin{equation}
+    \frac{\mathrm{d}^2 u}{\mathrm{d}\theta^2} + u = -\frac{m}{l^2 u^2}F(r) = \frac{Gm^2M}{l^2}.
+\end{equation}
+이때 $m$은 수성의 질량, $M$은 태양의 질량이다. 한편 상대성 이론은 중력에 $u^4$ 항을 도입하여 보정한다. 이를 반영한 결과는
+\begin{equation}
+    \frac{\mathrm{d}^2 u}{\mathrm{d}\theta^2} + u = \frac{Gm^2M}{l^2} + \frac{3GM}{c^2}u^2.
+    \label{eq:8.9.2}
+\end{equation}
+이때 $c$는 중력적 상호작용이 전파되는 속도이자, 짐작했듯이 빛의 속도이다. 편의를 위해 변수 치환
+\begin{equation*}
+    \frac{1}{\alpha} \equiv \frac{Gm^2M}{l^2}, \quad \delta \equiv \frac{3GM}{c^2}
+\end{equation*}
+을 도입하면 식 \ref{eq:8.9.2}는 다음과 같이 바뀐다.
+\begin{equation}
+    \frac{\mathrm{d}^2 u}{\mathrm{d}\theta^2} + u = \frac{1}{\alpha} + \delta u^2
+    \label{eq:8.9.3}
+\end{equation}
+식 \ref{eq:8.9.3}은 비선형 미분방정식이다. 3.4절에서 배운 섭동론을 적용하자. 우선 $\delta u^2$을 무시한 1차 근사에서는
+\begin{equation}
+    u_1 = \frac{1}{\alpha}(1+\epsilon \cos{\theta}).
+    \label{eq:8.9.4}
+\end{equation}
+이 식은 순수한 역제곱 법칙을 통해 얻은 식 \ref{eq:8.30}과 동일하다. 단지 $\alpha$에 들어가는 $\mu$가 $m$으로 바뀌었을 뿐이다. 다음으로 2차 근사는
+\begin{equation}
+    u_2 = \frac{1}{\alpha} \left[1 + \epsilon\cos{\theta} + \frac{\delta \epsilon}{\alpha} \theta \sin{\theta}\right] + \left[ \frac{\delta}{\alpha^2}\left(1+\frac{\epsilon^2}{2}\right)-\frac{\delta \epsilon^2}{6\alpha^2}\cos{2\theta}\right].
+\end{equation}
+이때 두 번째 괄호 안에 있는 항들은 시간이 지남에 따라 일정하거나 주기적으로 변한다. 즉, $u$에 변화에 크게 기여하지 못한다. 따라서 영년항 $u_{\mathbf{secular}}$은
+\begin{equation}
+    u_{\mathbf{secular}} = \frac{1}{\alpha} \left[1 + \epsilon\cos{\theta} + \frac{\delta \epsilon}{\alpha} \theta \sin{\theta}\right].
+\end{equation}
+이제 아주 작은 $\delta$에 대해 다음과 같은 테일러 전개
+\begin{equation}
+    \begin{aligned}
+        1 + \epsilon\cos{\left(\theta - \frac{\delta}{\alpha}\theta \right)} &= 1 + \epsilon \left(\cos{\theta}\cos{\frac{\delta}{\alpha}\theta} + \sin{\theta}\sin{\frac{\delta}{\alpha}\theta}\right) \\
+        &\approx 1 + \epsilon\cos{\theta} + \frac{\delta}{\alpha}\theta \sin{\theta}
+    \end{aligned}
+\end{equation}
+를 적용하면
+\begin{equation}
+    u_{\mathbf{secular}} \approx \frac{1}{\alpha} \left[1 + \epsilon\cos{\left(\theta - \frac{\delta}{\alpha}\theta \right)} \right]
+\end{equation}
+을 얻는다. $t=0$일 때 수성이 근일점에 위치하고, 이때 $\theta = 0$이 되도록 좌표축을 설정하자. 그렇다면 영년항의 코사인 항이 $0, 2\pi, 4\pi, \dots$일 때 수성은 다시 근일점에 도달하게 된다. $r$이 그때마다 최솟값을 가지기 때문이다. 즉, 다음 근일점에 위치하기 위한 조건은
+\begin{equation}
+    \theta - \frac{\delta}{\alpha}\theta = 2\pi \implies \theta = \frac{2\pi}{1-(\delta/\alpha)} \approx 2\pi \left(1+\frac{\delta}{\alpha}\right)
+\end{equation}
+이다. 그런데 한 바퀴 회전량인 $2\pi$를 초과하여 이동한 각도는 1회 공전 당 이동한 근일점의 이동량 $\Delta$이고, 이는
+\begin{equation}
+    \Delta \approx \frac{2\pi \delta}{\alpha} = 6\pi\left(\frac{GmM}{cl}\right)^2
+    \label{eq:8.63}
+\end{equation}
+와 같다. 이 식을 측정에 용이한 상수들의 조합으로 나타내어 보자. 식 \ref{eq:8.27}과 식 \ref{eq:8.32}를 이용하면 $l^2 = \mu k a (1-\epsilon^2)$으로 쓸 수 있다. 또 $k = GmM$이고, 태양과 수성의 질량을 고려하면 $\mu \approx m$이므로
+\begin{equation}
+    \Delta \approx \frac{6\pi GM}{ac^2(1-\epsilon^2)}
+    \label{eq:8.64}
+\end{equation}
+을 얻는다. 우리는 이 식으로부터 이심률 $\epsilon$이 크고 공전 궤도의 장반경 $a$가 작을수록 장축단 거리의 세차 운동이 커짐을 알 수 있다. 수성은 태양계의 행성 중 이심률이 가장 크고 장반경이 가장 짧은 행성이다. 측정값을 식 \ref{eq:8.64}에 대입한 결과는 1세기 당 $43.03'' \pm 0.03''$이다. 상대성 이론은 수성의 세차 운동을 잘 설명한다.
+\section{원 궤도의 안정성 (Stability of Circular Orbits)*}
 
 \newpage
 % Chapter 9 시작
 \chapter{입자계의 운동역학 (Dynamics of a System of Particles)}
 
+\section{개요}
+
+\section{질량중심 (Center of Mass)}
+
+\section{계의 선운동량 (Linear Momentum of the System)}
+
+\section{계의 각운동량 (Angular Momentum of the System)}
+
+\section{계의 에너지 (Energy of the System)}
+
+\section{탄성 충돌 (Elastic Collisions)}
+
+\section{비탄성 충돌 (Inelastic Collisions)}
+
+\section{산란 단면적 (Scattering Cross Sections)}
+
+\section{로켓 운동 (Rocket Motion)}
+
 \newpage
 % Chapter 10 시작
-\chapter{비관성 좌표계의 운동 (Motion in a Noninertial Reference Frame)}
+\chapter{비관성계의 운동 (Motion in a Noninertial Reference Frame)}
+
+\section{개요}
+
+\section{회전하는 좌표계 (Rotating Coordinate System)}
+
+\section{원심력과 코리올리 힘 (Centrifugal and Coriolis Forces)}
+
+\section{지구 표면 위의 운동 (Motions on the Earth's Surface)}
 
 \newpage
 % Chapter 11 시작
 \chapter{강체의 운동역학 (Dynamics of Rigid Bodies)}
 
+\section{개요}
+
+\section{관성 텐서 (Inertia Tensor)}
+
+\section{강체의 각운동량 (Angular Momentum of Rigid Bodies)}
+
+\section{관성 주축 (Principle Axis)}
+
+\section{오일러 각 (Eulerian Angles)}
+
+\section{강체의 오일러 방정식 (Euler's Equations for a Rigid Body)}
+
+\section{장동 (Nutations)}
+
+\section{강체 회전의 안정성 (Stability of Rigid-Body Rotations)}
+
 \newpage
 % Chapter 12 시작
 \chapter{결합된 진동 (Coupled Oscillations)}
 
+\section{개요}
+
+\section{결합된 조화 진동자(Coupled Harmonic Oscillators)}
+
+\section{고유벡터의 직교성 (Orthogonality of the Eigenvectors)}
+
+\section{표준 좌표계 (Normal Coordinates)}
+
+\section{분자 진동 (Molecular Vibrations)}
+
+\section{질량이 걸린 현 (The Loaded String)}
+
 \newpage
 % Chapter 13 시작
 \chapter{파동 (Waves)}
+
+\section{개요}
+
+\section{연속된 현 (Continuous String)}
+
+\section{진동하는 현의 에너지 (Energy of a Vibrating String)}
+
+\section{파동 방정식 (Wave Equation)}
+
+\section{위상속도, 분산, 감쇠 (Phase Velocity, Dispersion, and Attenuation)}
+
+\section{군속도와 파동묶음 (Group Velocity and Wave Packets)}
 
 \end{document}
